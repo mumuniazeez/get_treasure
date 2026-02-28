@@ -1,0 +1,50 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Blank Pixel Game",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":0,
+  "Folders":[
+    {"$GMFolder":"","%Name":"objects","folderPath":"folders/objects.yy","name":"objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"bg","folderPath":"folders/sprites/bg.yy","name":"bg","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"player","folderPath":"folders/sprites/player.yy","name":"player","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.1400.4.1003",
+  },
+  "name":"Blank Pixel Game",
+  "resources":[
+    {"id":{"name":"player_idle_o","path":"objects/player_idle_o/player_idle_o.yy",},},
+    {"id":{"name":"player_idle_o1","path":"objects/player_idle_o1/player_idle_o1.yy",},},
+    {"id":{"name":"player_swimming_o","path":"objects/player_swimming_o/player_swimming_o.yy",},},
+    {"id":{"name":"player_swimming_o1","path":"objects/player_swimming_o1/player_swimming_o1.yy",},},
+    {"id":{"name":"Room1_1","path":"rooms/Room1_1/Room1_1.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"bg_image","path":"sprites/bg_image/bg_image.yy",},},
+    {"id":{"name":"bg_image1","path":"sprites/bg_image1/bg_image1.yy",},},
+    {"id":{"name":"player_idle_s","path":"sprites/player_idle_s/player_idle_s.yy",},},
+    {"id":{"name":"player_idle_s1","path":"sprites/player_idle_s1/player_idle_s1.yy",},},
+    {"id":{"name":"player_swiming_s","path":"sprites/player_swiming_s/player_swiming_s.yy",},},
+    {"id":{"name":"player_swiming_s1","path":"sprites/player_swiming_s1/player_swiming_s1.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Room1_1","path":"rooms/Room1_1/Room1_1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
