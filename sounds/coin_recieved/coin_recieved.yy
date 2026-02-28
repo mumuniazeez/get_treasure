@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"coin_recieved",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.0,
+  "exportDir":"",
+  "name":"coin_recieved",
+  "parent":{
+    "name":"Blank Pixel Game",
+    "path":"Blank Pixel Game.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"coin_recieved.wav",
+  "volume":1.0,
+}
